@@ -2,7 +2,7 @@
 
 import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react"
 import { TikTokIcon } from "@/components/ui/custom-icons"
-import Link from "next/link"
+import Link from "@/components/link"
 import { useLanguage } from "@/lib/i18n/context"
 import { useValidatedTranslations } from "@/lib/i18n/use-validated-translations"
 import { useState, useEffect } from "react"
@@ -251,14 +251,6 @@ export default function Footer() {
             <p className="text-neutral-500">
               &copy; {new Date().getFullYear()} Mosob Asmara. {mounted ? t("footer.rights") : "All rights reserved."}
             </p>
-            <div className="flex space-x-8 mt-4 md:mt-0 text-neutral-500">
-              <Link href="/privacy" className="hover:text-gold-500 transition-colors duration-300">
-                {mounted ? t("footer.privacy") : "Privacy Policy"}
-              </Link>
-              <Link href="/terms" className="hover:text-gold-500 transition-colors duration-300">
-                {mounted ? t("footer.terms") : "Terms of Service"}
-              </Link>
-            </div>
           </div>
         </div>
       </div>
